@@ -1,85 +1,18 @@
-<h1 align="center">Hi 👋, I'm Wenliang Peng</h1>
-<h3 align="center">A passionate developer in AI</h3>
+### Wenliang Peng
 
-- 🔭 I’m currently working on **large language model**
+Building at the intersection of **Multimodal LLM Training, Agentic Systems, and Systems Engineering**.
 
-- 🌱 I’m currently learning **large language model**
+I care less about how many lines of code get written, and more about building reliable workflows, clean abstractions, and software that actually holds up in production.
 
-<!-- <h3 align="left">Connect with me:</h3> -->
-<!-- <p align="left">
-</p> -->
+#### Focus
+- **Multimodal LLM Training** — pretraining, SFT / RLHF, and data pipelines for vision-language models
+- **Agentic Workflows** — tool use, evaluation, and context engineering for reliable LLM systems
+- **Systems Engineering** — C++ / Linux foundations under AI workloads
 
-<h3 align="center">Languages and Tools:</h3>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,ros,docker,azure,git,linux,py,pytorch,cmake,githubactions,powershell,md&perline=6" />
-  </a>
-</p>
+#### Stack
+- **Model Training:** Multimodal LLMs · Pretraining / SFT / RLHF · Distributed Training · Megatron / ms-swift
+- **AI & Agents:** LLM Agent Workflows · MCP · Context Engineering · Evals
+- **Core:** Python · PyTorch · C++ · Linux
 
-
-<!-- <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=bpwl0121&show_icons=true&locale=en&layout=compact" alt="bpwl0121" /></p> -->
-
-<!-- <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=bpwl0121&" alt="bpwl0121" /></p> -->
-
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-895%20hrs%209%20mins-blue?style=flat)
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-281%20hrs%2035%20mins-blue?style=flat)
-
-**🐱 My GitHub Data** 
-
-> 📦 226.8 kB Used in GitHub's Storage 
- > 
-> 🏆 320 Contributions in the Year 2026
- > 
-> 💼 Opted to Hire
- > 
-> 📜 11 Public Repositories 
- > 
-> 🔑 8 Private Repositories 
- > 
-**I'm a Night 🦉** 
-
-```text
-🌞 Morning                123 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.65 % 
-🌆 Daytime                163 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.79 % 
-🌃 Evening                635 commits         ████████████░░░░░░░░░░░░░   49.84 % 
-🌙 Night                  353 commits         ███████░░░░░░░░░░░░░░░░░░   27.71 % 
-```
-📅 **I'm Most Productive on Sunday** 
-
-```text
-Monday                   214 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.80 % 
-Tuesday                  146 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.46 % 
-Wednesday                171 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.42 % 
-Thursday                 148 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.62 % 
-Friday                   139 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.91 % 
-Saturday                 200 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.70 % 
-Sunday                   256 commits         █████░░░░░░░░░░░░░░░░░░░░   20.09 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Asia/Shanghai
-
-💬 Programming Languages: 
-No Activity Tracked This Week
-
-🔥 Editors: 
-No Activity Tracked This Week
-
-💻 Operating System: 
-No Activity Tracked This Week
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-No AI Coding Activity Tracked This Week
-```
-
-
- Last Updated on 31/10/2026 21:46:10 UTC
-<!--END_SECTION:waka-->
+---
+<sub>Less noise, more signal.</sub>
